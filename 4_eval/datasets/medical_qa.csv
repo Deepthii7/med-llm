@@ -1,1 +1,23 @@
 id,question,reference_answer,category,difficulty,source_url
+
+MED001,"What does blood pressure measure?","Blood pressure measures the force exerted by circulating blood against the walls of the arteries.","Cardiology","easy","https://medlineplus.gov/highbloodpressure.html"
+MED002,"What is systolic blood pressure?","Systolic blood pressure is the pressure in the arteries when the heart beats and pumps blood.","Cardiology","easy","https://medlineplus.gov/lab-tests/measuring-blood-pressure/"
+MED003,"What is diastolic blood pressure?","Diastolic blood pressure is the pressure in the arteries when the heart rests between beats.","Cardiology","easy","https://medlineplus.gov/lab-tests/measuring-blood-pressure/"
+MED004,"What is hypertension?","Hypertension is the medical term for persistently high blood pressure.","Cardiology","easy","https://www.who.int/health-topics/hypertension"
+MED005,"Why can hypertension go unnoticed in some people?","Many people with hypertension do not experience noticeable symptoms, so measuring blood pressure is important for detecting it.","Cardiology","medium","https://www.who.int/health-topics/hypertension"
+MED006,"What is anemia?","Anemia is a condition in which the blood does not have enough healthy red blood cells or hemoglobin to carry adequate oxygen to the body's tissues.","Hematology","easy","https://medlineplus.gov/anemia.html"
+MED007,"What is the role of hemoglobin in the body?","Hemoglobin is an iron-containing protein in red blood cells that carries oxygen from the lungs to the rest of the body.","Hematology","easy","https://medlineplus.gov/anemia.html"
+MED008,"What is the primary role of insulin?","Insulin is a hormone produced by the pancreas that helps regulate blood glucose by allowing glucose to move from the bloodstream into cells.","Endocrinology","easy","https://medlineplus.gov/lab-tests/insulin-in-blood-test/"
+MED009,"What is diabetes?","Diabetes is a chronic disease in which the body cannot properly regulate the amount of glucose in the blood.","Endocrinology","easy","https://medlineplus.gov/ency/article/001214.htm"
+MED010,"What is dehydration?","Dehydration occurs when the body loses more fluid than it replaces, leaving it without enough water and fluids to function normally.","General Medicine","easy","https://medlineplus.gov/ency/article/000982.htm"
+
+MED011,"What is asthma?","Asthma is a chronic lung disease in which the airways become inflamed and narrowed, causing symptoms such as coughing, wheezing and shortness of breath.","Respiratory Medicine","easy","https://medlineplus.gov/asthma.html"
+MED012,"What happens to the airways during an asthma attack?","The airways become inflamed and narrowed, and the muscles surrounding them may tighten, making it harder for air to move through.","Respiratory Medicine","medium","https://medlineplus.gov/ency/article/000141.htm"
+MED013,"What is pneumonia?","Pneumonia is an infection of one or both lungs that can cause the air sacs to fill with fluid or pus.","Respiratory Medicine","easy","https://medlineplus.gov/pneumonia.html"
+MED014,"Which types of microorganisms can cause pneumonia?","Pneumonia can be caused by bacteria, viruses and fungi.","Infectious Diseases","easy","https://medlineplus.gov/pneumonia.html"
+MED015,"Why are antibiotics ineffective against viral pneumonia?","Antibiotics act against bacteria and do not kill viruses, so they do not treat viral pneumonia.","Pharmacology","medium","https://medlineplus.gov/pneumonia.html"
+MED016,"What is the main function of the lungs?","The lungs exchange gases: oxygen enters the blood and carbon dioxide is removed from the blood during breathing.","Respiratory Medicine","easy","https://medlineplus.gov/ency/article/000007.htm"
+MED017,"What is the role of red blood cells in oxygen transport?","Red blood cells contain hemoglobin, which binds oxygen and transports it from the lungs to body tissues.","Hematology","easy","https://medlineplus.gov/anemia.html"
+MED018,"What is the immune system's primary function?","The immune system helps protect the body against infections and other harmful substances.","Immunology","easy","https://medlineplus.gov/ency/article/000093.htm"
+MED019,"What is a vaccine designed to do?","A vaccine stimulates the immune system to develop protection against a specific disease.","Immunology","easy","https://www.who.int/health-topics/vaccines-and-immunization"
+MED020,"What is an infectious disease?","An infectious disease is an illness caused by organisms such as bacteria, viruses, fungi or parasites.","Infectious Diseases","easy","https://medlineplus.gov/infectiousdiseases.html"
