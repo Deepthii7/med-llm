@@ -1,0 +1,21 @@
+
+hf_org: med-llm-team
+
+student_model: Qwen/Qwen2.5-1.5B-Instruct
+teacher_model: Qwen/Qwen2.5-7B-Instruct
+
+datasets:
+  corpus: med-llm-team/med-corpus-clean
+  sft: med-llm-team/med-sft-data
+  preference: med-llm-team/med-pref-data
+  test_domain: med-llm-team/med-test-200
+  test_hallucination: med-llm-team/med-halluc-100
+
+models:
+  sft: med-llm-team/qwen-med-sft
+  dpo: med-llm-team/qwen-med-dpo
+  distilled: med-llm-team/qwen-med-distilled
+  dpo_bnb4: med-llm-team/qwen-med-dpo-bnb4
+  dpo_gguf: med-llm-team/qwen-med-dpo-gguf
+
+wandb_project: med-llm

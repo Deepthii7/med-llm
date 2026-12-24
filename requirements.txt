@@ -1,0 +1,19 @@
+
+# Configuration
+PyYAML
+
+# Model loading and inference
+torch
+transformers
+huggingface_hub
+ollama
+
+# Evaluation
+lm-eval
+
+# Experiment tracking
+wandb
+
+# Data analysis and visualisation
+pandas
+matplotlib
